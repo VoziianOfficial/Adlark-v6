@@ -365,10 +365,10 @@ section h2{font-size:clamp(36px,3.8vw,60px);text-wrap:balance}
 #services .card>span{font-weight:700}
 .network,.route,.launch,.desk,.lawHero{padding:clamp(26px,3.4vw,55px);background:#f3f7ff}
 .network{background:#fff}
-.tabs,.benefits,.benefits div,.roadInfo,.sheet,.compose,.reviewScore,.footTop,.lawNav a,.phone span,.versus p{display:flex;align-items:center;justify-content:center}
+.tabs,.benefits,.benefits div,.roadInfo,.sheet,.compose,.reviewScore,.footTop,.lawNav a,.phone span,.versus article p{display:flex;align-items:center;justify-content:center}
 .tabs{gap:5px;margin:26px auto 34px;border:1px solid #dfe7f3;padding:6px;border-radius:48px;width:max-content;max-width:100%;box-shadow:0 4px 0 #eef3fb}
 .tabs button{padding:10px 24px;border-radius:28px;font-weight:650}
-.tabs svg,.tabs img,.benefits svg,.lawNav svg,.versus p svg,.phone svg{width:24px;flex-shrink:0;color:#256aeb}
+.tabs svg,.tabs img,.benefits svg,.lawNav svg,.versus article p svg,.phone svg{width:24px;flex-shrink:0;color:#256aeb}
 .tabs [aria-pressed=true]{color:#145acb;background:#e8f1ff}
 .channelBody{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;background:#edf4ff;padding:32px 6%;border-radius:28px}
 .adText{max-width:460px}
@@ -423,8 +423,8 @@ section h2{font-size:clamp(36px,3.8vw,60px);text-wrap:balance}
 .versus article:hover img{transform:scale(1.05) rotate(3deg)}
 .versus h3{position:absolute;top:-23px;left:50%;translate:-50%;background:#606d80;color:white;padding:11px 26px;border-radius:16px;font-size:22px;letter-spacing:-.025em}
 .versus article+article h3,.versus>div>strong{background:var(--blue)}
-.versus p{justify-content:start;gap:10px;color:inherit;font-weight:650;width:58%}
-.versus p svg{width:34px;padding:6px;background:white;border-radius:50%}
+.versus article p{justify-content:start;gap:10px;color:inherit;font-weight:650;width:58%}
+.versus article p svg{width:34px;padding:6px;background:white;border-radius:50%}
 .versus article:first-child svg{color:#687085}
 .versus>div>strong{position:absolute;top:50%;left:50%;translate:-50% -50%;width:58px;aspect-ratio:1;border:5px solid white;color:white;display:grid;place-items:center;border-radius:50%}
 #compare{background:#fff}
@@ -520,8 +520,8 @@ footer{padding:0 0 70px;background:#f1f6ff}
 :root{--header:82px}
 .bar{height:63px}
 .versus article{padding-left:4%}
-.versus p{font-size:14px;gap:6px;width:61%}
-.versus p svg{width:26px;padding:4px}
+.versus article p{font-size:14px;gap:6px;width:61%}
+.versus article p svg{width:26px;padding:4px}
 .benefits div{font-size:14px}
 .channelBody{gap:5%;padding:25px}
 .platform{min-height:330px}
@@ -546,7 +546,7 @@ footer{padding:0 0 70px;background:#f1f6ff}
 .trio p{margin:0}
 .versus article>img{width:60%;position:static;margin:auto}
 .versus article{padding:23px 10px 0}
-.versus p{width:100%;justify-content:start;padding-left:9%;margin:12px 0}
+.versus article p{width:100%;justify-content:start;padding-left:9%;margin:12px 0}
 .versus>div>strong{width:46px;font-size:14px}
 .desk{grid-template-columns:1fr 1fr;gap:0}
 .desk h2{font-size:32px}
