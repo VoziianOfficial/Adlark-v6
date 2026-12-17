@@ -26,6 +26,7 @@ window.config = {
     "endpoint": "contact.php",
     "subject": "New agency enquiry",
     "button": "Send request",
+    "sending": "Sending…",
     "success": "Thank you! We have successfully received your request. Our team will review your information and get back to you shortly.",
     "error": "Your request could not be sent. Please try again or email us directly.",
     "options": ["Google Ads","Meta Ads","Analytics","Collaboration","General enquiry"]
