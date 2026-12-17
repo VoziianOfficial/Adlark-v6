@@ -7,7 +7,7 @@ window.config = {
   "email": "hello@adlarkstudio.example",
   "address": "",
   "footer": "Independent performance marketing studio",
-  "disclaimer": "{name} is an independent agency. We are not affiliated with or endorsed by Google or Meta. Trademarks belong to their owners. Testimonials, prices and campaign results are illustrative. Actual performance varies.",
+  "disclaimer": "{name} is an independent agency, not affiliated with or endorsed by Google or Meta. Trademarks belong to their respective owners. Advertising results, placements and platform approval are not guaranteed. Performance depends on budget, competition, the offer and measurement. Agency fees are separate from advertising spend; see pricing and Terms of Use for details.",
   "links": {
     "About": "index.html#about",
     "Work": "index.html#work",
@@ -21,7 +21,7 @@ window.config = {
     "title": "Advertise & Collaborate",
     "text": "We are always open to new opportunities, high-impact collaborations, and tailored business partnerships. Whether you want to advertise your brand to our audience, launch a joint project, or book our professional services, we are ready to bring your ideas to life. Every business is unique, and we don't believe in one-size-fits-all solutions. Please reach out to us using the contact form below, tell us a bit about your goals, and our team will get back to you with an exclusive, custom-tailored proposal designed strictly for your budget and objectives. Let’s build something great together."
   },
-  "notice": {"text":"We use local storage.","link":"Cookie policy","button":"Got it"},
+  "notice": {"text":"Got it saves this notice choice on your device. No analytics or advertising trackers are loaded.","link":"Cookie policy","button":"Got it"},
   "form": {
     "endpoint": "contact.php",
     "subject": "New agency enquiry",
