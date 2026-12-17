@@ -1,0 +1,67 @@
+body{--accent:#2475fa;--surface:#ebf4ff;--motion:find}
+body[data-page=meta]{--accent:#1762e7;--surface:#f0f0ff;--motion:flipCard}
+body[data-page=analytics]{--accent:#e88300;--surface:#fff6dd;--motion:growUp}
+.serviceExample{padding:clamp(20px,3vw,46px);background:var(--surface);border-radius:34px;grid-template-columns:1.16fr 1fr;gap:6%}
+.serviceExample p{margin:24px 0;max-width:45ch}
+.studioFrame{background:white;border:1px solid #dfe7fb;border-radius:22px;position:relative;box-shadow:0 6px 0 #c8d8f6,0 16px 27px #24377120;transition:.42s;rotate:-1.6deg}
+.studioFrame:hover{rotate:0deg;translate:0 -6px}
+.studioFrame>div:first-child{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:#425270;padding:11px 20px}
+.studioFrame svg{width:24px;color:var(--accent)}
+.serviceExample figure{height:auto;aspect-ratio:2;border-radius:0 0 21px 21px}
+.studioFrame .signal{position:absolute;bottom:-12px;right:-15px;display:flex;align-items:center;gap:5px;border-radius:35px;background:white;height:54px;padding:0 19px;box-shadow:0 5px 16px #16305836}
+.signal i{width:8px;height:24px;border-radius:9px;animation:levels 1.4s ease-in-out infinite alternate;animation-delay:calc(-.4s * var(--n))}
+.signal svg{margin-right:7px;animation:var(--motion) 3s infinite ease-in-out}
+@keyframes levels{from{scale:1 .38}to{scale:1 1.17}}
+@keyframes find{40%{transform:translate(5px,-4px) rotate(12deg)}70%{transform:translate(-3px,3px) rotate(-8deg)}}
+@keyframes flipCard{50%{transform:perspective(400px) rotateY(-32deg) rotate(6deg) translateY(-7px)}}
+@keyframes growUp{50%{scale:1 1.15;translate:0 -5px}}
+.month .card{isolation:isolate;overflow:hidden;position:relative;justify-content:end;padding:clamp(10px,1vw,18px);padding-top:clamp(164px,16vw,248px);border:0;box-shadow:0 5px var(--tint),0 15px 25px #29355918}
+.month .card img{position:absolute;inset:0;height:100%;object-fit:cover;z-index:-1;transition:transform .65s}
+.month .card>div{background:white;border-radius:18px;padding:18px;width:100%;flex:1;transition:.36s}
+.month h3{display:flex;align-items:center;gap:10px;font-size:clamp(22px,2vw,30px)}
+.month h3:before{content:'';width:13px;height:13px;border-radius:50%;background:var(--tint);box-shadow:0 0 0 4px color-mix(in srgb,var(--tint) 14%,white)}
+.month .card p{margin:8px 0 0;font-size:16px;line-height:1.45}
+.month .card:hover img{transform:scale(1.09) rotate(2deg)}
+.month .card:hover>div{translate:0 -6px}
+.channelBody{background:var(--surface)}
+.network .tabs button[aria-pressed=true] svg,.trio .card:hover img{animation:var(--motion) 2.4s infinite}
+.previewBody strong{animation:revealResult .85s both}
+@keyframes revealResult{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+#work article{background:var(--surface)}
+#work figure img{transition:transform .62s}
+#work article:hover figure img{transform:scale(1.06)}
+.serviceChange article>svg{position:absolute;width:32%;right:5%;top:50%;translate:0 -48%;background:white;border-radius:18px;padding:10px;box-shadow:0 6px #26386d16}
+.serviceChange article:hover>svg{rotate:-5deg;scale:1.06}
+.serviceChange article p{width:61%;font-size:clamp(14px,1.3vw,18px)}
+.serviceChange article p svg{flex:none}
+.visible.serviceChange article>svg rect,#pricing article:hover .planTop rect{transform-box:fill-box;transform-origin:bottom;animation:barRise .65s var(--delay) backwards}
+@keyframes barRise{from{transform:scaleY(.04)}}
+[data-page=meta] .serviceChange article>svg rect{animation-name:flyIn}
+@keyframes flyIn{from{transform:translateX(-22px);opacity:0}}
+[data-page=google] .serviceChange article>svg rect{animation-name:revealResult}
+.trio img{aspect-ratio:1;object-fit:contain}
+@media(max-width:820px){
+.serviceExample{grid-template-columns:1fr;gap:40px;padding-bottom:32px}
+.studioFrame{max-width:570px;width:100%;margin:auto}
+.serviceExample>div:last-child{text-align:center}
+.serviceExample p{margin:20px auto}
+.month .card{padding:12px;min-height:180px;align-items:end}
+.month .card img{width:48%}
+.month .card>div{width:59%;display:grid;align-content:center}
+.serviceChange article>svg{padding:5px}
+}
+@media(max-width:640px){
+.serviceExample{padding:13px 13px 30px;border-radius:24px}
+.studioFrame{rotate:0deg}
+.studioFrame>div:first-child{padding:8px 11px;font-size:12px}
+.studioFrame .signal{height:38px;right:6px;bottom:-16px;padding:0 12px}
+.signal i{height:16px;width:6px}
+.studioFrame svg{width:18px}
+.month .card{padding-top:clamp(150px,50vw,245px)}
+.month .card img,.month .card>div{width:100%}
+.month .card img{object-position:center 38%}
+.month .card p{font-size:15px}
+.serviceChange article p{font-size:13px}
+.serviceChange article>svg{right:3%}
+.network .tabs button{font-size:12px}
+}
